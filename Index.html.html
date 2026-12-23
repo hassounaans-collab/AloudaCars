@@ -1,0 +1,1039 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fdf6f9" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#180a12" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="نادلين" />
+<meta name="description" content="نادلين: تطبيق ويب عربي بصوت نسائي مصري، يضاف للشاشة الرئيسية ويفتح بملء الشاشة، في ملف واحد جاهز للنشر على GitHub Pages." />
+<link rel="apple-touch-icon" sizes="512x512" href="data:image/png;base64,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" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23d81b9a'/%3E%3Cstop offset='1' stop-color='%23ff5f7e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3E%D9%86%3C/text%3E%3C/svg%3E" />
+<title>نادلين</title>
+<style>
+  :root{
+    --bg:#fdf6f9; --card:#ffffff; --ink:#2b1220; --muted:#7a5a6b; --line:#f3dbe7;
+    --pink:#d81b9a; --rose:#ff5f7e; --grad:linear-gradient(120deg,#d81b9a,#ff5f7e);
+    --bubble-me:#fde7f3; --bubble-her:#ffffff; --ok:#0c7a4d; --warn:#9a5b00;
+    --shadow:0 10px 30px rgba(194,24,122,.12);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#180a12; --card:#241019; --ink:#fbeef5; --muted:#c9a3b6; --line:#3d1c2d;
+      --bubble-me:#3d1430; --bubble-her:#241019; --shadow:0 10px 30px rgba(0,0,0,.45); }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic","Noto Sans Arabic",system-ui,sans-serif;
+    line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,input,select,textarea{font:inherit;color:inherit}
+  button{cursor:pointer;min-height:40px}
+  .wrap{max-width:1180px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top,0px)) 14px 40px}
+  @media (display-mode: standalone){ #publish{display:none} }
+  body.standalone #publish{display:none}
+  .install-steps{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:12px}
+  .install-steps h3{margin:0 0 4px}
+  header.top{display:flex;align-items:center;gap:12px;padding:10px 2px 14px;flex-wrap:wrap}
+  .avatar{width:52px;height:52px;border-radius:16px;background:var(--grad);color:#fff;
+    display:grid;place-items:center;font-size:28px;font-weight:800;box-shadow:var(--shadow);flex:none}
+  header.top h1{margin:0;font-size:26px;line-height:1.2}
+  header.top p{margin:0;color:var(--muted);font-size:14px}
+  .pill{margin-inline-start:auto;background:var(--card);border:1px solid var(--line);
+    border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+  .pill.on{color:var(--ok)} .pill.off{color:var(--warn)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;
+    padding:18px;box-shadow:var(--shadow);margin-bottom:16px}
+  .card h2{margin:0 0 6px;font-size:20px}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .muted{color:var(--muted);font-size:14px}
+  .btn{background:var(--grad);color:#fff;border:0;border-radius:14px;padding:10px 20px;
+    font-weight:800;font-size:16px;box-shadow:var(--shadow)}
+  .btn:active{transform:scale(.98)}
+  .btn.ghost{background:var(--card);color:var(--pink);border:1.5px solid var(--pink);box-shadow:none}
+  .btn.small{padding:6px 14px;font-size:14px;border-radius:11px;min-height:38px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .field{display:flex;flex-direction:column;gap:4px;flex:1;min-width:150px}
+  .field label{font-size:13px;font-weight:700;color:var(--muted)}
+  input[type=text],input[type=password],input[type=number],select,textarea{
+    background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:44px;width:100%}
+  textarea{resize:vertical}
+  ol.steps{margin:10px 0;padding-inline-start:22px}
+  ol.steps li{margin:7px 0}
+  code{direction:ltr;unicode-bidi:embed;background:var(--bg);border:1px solid var(--line);
+    border-radius:8px;padding:1px 8px;font-size:14px;word-break:break-all}
+  .linkbox{direction:ltr;text-align:left;background:var(--bg);border:1.5px dashed var(--pink);
+    border-radius:14px;padding:12px 14px;font-weight:700;word-break:break-all;flex:1;min-width:220px}
+  .grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+  @media (min-width:920px){.grid{grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr)}}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .chip{background:var(--bg);border:1px solid var(--line);border-radius:999px;
+    padding:6px 16px;font-weight:700;min-height:38px}
+  .chip.active{background:var(--grad);color:#fff;border-color:transparent}
+  #msgs{display:flex;flex-direction:column;gap:10px;min-height:300px;max-height:56vh;
+    overflow-y:auto;padding:4px 2px;scrollbar-width:thin}
+  .msg{max-width:88%;padding:11px 15px;border-radius:18px;white-space:pre-wrap;word-break:break-word}
+  .msg.her{align-self:flex-start;background:var(--bubble-her);border:1px solid var(--line);
+    border-bottom-right-radius:6px}
+  .msg.me{align-self:flex-end;background:var(--bubble-me);border-bottom-left-radius:6px}
+  .msg .who{display:block;font-size:12px;font-weight:800;color:var(--pink);margin-bottom:2px}
+  .msg .speak{margin-top:6px;background:none;border:0;color:var(--pink);font-weight:700;
+    font-size:13px;padding:4px 2px;min-height:32px}
+  .composer{display:flex;gap:8px;margin-top:12px;align-items:flex-end}
+  .composer textarea{flex:1;min-height:48px;max-height:130px}
+  .iconbtn{width:48px;height:48px;flex:none;border-radius:14px;border:1px solid var(--line);
+    background:var(--bg);font-size:20px;display:grid;place-items:center}
+  .iconbtn.rec{background:var(--rose);color:#fff}
+  .quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .quick button{background:var(--bg);border:1px solid var(--line);border-radius:999px;
+    padding:5px 14px;font-size:13.5px;min-height:36px}
+  .tool{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+  .tool:first-of-type{border-top:0;padding-top:0;margin-top:0}
+  .out{background:var(--bg);border:1px solid var(--line);border-radius:12px;
+    padding:10px 13px;margin-top:8px;white-space:pre-wrap;min-height:44px}
+  .note{font-size:13px;color:var(--muted)}
+  .banner{display:none;background:var(--grad);color:#fff;border-radius:16px;
+    padding:14px 18px;font-weight:800;margin-bottom:16px;box-shadow:var(--shadow)}
+  .banner.show{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .banner button{background:#fff;color:var(--pink);border:0;border-radius:10px;
+    padding:6px 16px;font-weight:800;min-height:38px}
+  #lock{position:fixed;inset:0;background:var(--bg);z-index:50;display:none;
+    place-items:center;padding:20px}
+  #lock.show{display:grid}
+  #lock .box{text-align:center;max-width:340px;width:100%}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:8px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="avatar" aria-hidden="true">ن</div>
+    <div>
+      <h1>نادلين</h1>
+      <p>مساعدتك العربية بصوتها النسائي المصري</p>
+    </div>
+    <span class="pill off" id="modePill">الوضع المحلي</span>
+  </header>
+
+  <div class="banner" id="banner" role="alert">
+    <span id="bannerText"></span>
+    <button type="button" id="bannerClose">تمام</button>
+  </div>
+
+  <div class="grid">
+    <!-- ===== الشات ===== -->
+    <section class="card" aria-label="محادثة نادلين">
+      <div class="chips" id="personas" role="group" aria-label="اختار الشخصية"></div>
+      <div id="msgs" aria-live="polite"></div>
+      <div class="quick" id="quick"></div>
+      <form class="composer" id="composer">
+        <button type="button" class="iconbtn" id="micBtn" aria-label="اتكلم بالمايك" title="اتكلم بالمايك">🎙️</button>
+        <textarea id="input" rows="1" placeholder="اكتب لنادلين هنا…" aria-label="رسالتك"></textarea>
+        <button type="submit" class="btn" id="sendBtn">ابعت</button>
+      </form>
+      <div class="row" style="margin-top:10px">
+        <label class="note" style="display:flex;gap:8px;align-items:center;min-height:36px">
+          <input type="checkbox" id="speakToggle" style="width:20px;height:20px">
+          نادلين ترد بصوتها
+        </label>
+        <button type="button" class="btn ghost small" id="newChatBtn">محادثة جديدة</button>
+      </div>
+    </section>
+
+    <!-- ===== الأدوات ===== -->
+    <aside>
+      <section class="card">
+        <h2 style="font-size:18px">لوحة يومي</h2>
+        <p class="muted" id="todayLine" style="margin:0"></p>
+        <div class="out" id="challengeBox"></div>
+      </section>
+
+      <section class="card">
+        <div class="tool">
+          <h3>مفتاح الذكاء (Gemini)</h3>
+          <p class="note">هات مفتاح مجاني من <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> والصقه هنا، ونادلين هترد بذكاء كامل. المفتاح بيقعد في الصفحة المفتوحة بس ومش بيتحفظ ولا بيتبعت لأي مكان غير جوجل.</p>
+          <div class="field" style="margin-bottom:8px">
+            <label for="apiKey">المفتاح</label>
+            <input type="password" id="apiKey" dir="ltr" autocomplete="off" placeholder="الصق المفتاح هنا">
+          </div>
+          <div class="field" style="margin-bottom:8px">
+            <label for="modelName">النموذج (بيتختار الأفضل المتاح لمفتاحك)</label>
+            <select id="modelName" dir="ltr"></select>
+          </div>
+          <div class="row">
+            <button type="button" class="btn small" id="testKeyBtn">جرّب المفتاح واختار أفضل نموذج</button>
+            <span class="note" id="keyStatus"></span>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <label class="note" style="display:flex;gap:8px;align-items:center;min-height:36px">
+              <input type="checkbox" id="searchToggle" checked style="width:20px;height:20px">
+              بحث بمصادر من جوجل لما السؤال يحتاج معلومة حديثة
+            </label>
+            <label class="note" style="display:flex;gap:8px;align-items:center;min-height:36px">
+              <input type="checkbox" id="reviewToggle" checked style="width:20px;height:20px">
+              مراجعة ذاتية قبل الرد (بتستهلك طلب إضافي من حصتك المجانية)
+            </label>
+          </div>
+          <p class="note">الحدود بصراحة: الذكاء ده شغال بمفتاحك انت وحصته المجانية من جوجل، فلو خلصت الحصة أو النموذج مش متاح هنبدّل تلقائيًا لنموذج تاني متاح. البحث بالمصادر بيشتغل حسب النموذج، ولو ما نفعش الرد بييجي من غيره. والذاكرة والمحادثة للجلسة المفتوحة بس ومش بيتحفظوا بعد قفل الصفحة.</p>
+        </div>
+
+        <div class="tool">
+          <h3>صوت نادلين</h3>
+          <p class="note" id="voiceStatus">بدوّر على صوت عربي نسائي على جهازك…</p>
+          <div class="field" style="margin-bottom:8px">
+            <label for="voiceList">الأصوات العربية على جهازك</label>
+            <select id="voiceList"></select>
+          </div>
+          <div class="row">
+            <button type="button" class="btn small" id="pinVoiceBtn">ثبّته صوتها</button>
+            <button type="button" class="btn ghost small" id="testVoiceBtn">اسمعه</button>
+          </div>
+          <p class="note">صوتها بيتثبت ومش بيتغير طول ما الصفحة مفتوحة، ومش هنشغّل صوت راجل باسمها أبدًا.</p>
+        </div>
+
+
+        <div class="tool">
+          <h3>ذاكرة نادلين عنك</h3>
+          <p class="note">اكتب حاجات عايزها تفتكرها طول الجلسة (اسمك، شغلك، تفضيلاتك)، وهتاخدها في اعتبارها في كل رد. للجلسة دي بس ومش بتتحفظ بعد قفل الصفحة.</p>
+          <div class="field">
+            <label for="memoryNotes">افتكري عني إن…</label>
+            <textarea id="memoryNotes" rows="2" placeholder="مثال: اسمي محمد، بشتغل في السيارات، بحب الردود المختصرة"></textarea>
+          </div>
+        </div>
+
+        <div class="tool">
+          <h3>قوالب جاهزة</h3>
+          <div class="field" style="margin-bottom:8px">
+            <label for="tplKind">نوع القالب</label>
+            <select id="tplKind">
+              <option value="followup">متابعة عميل سيارات</option>
+              <option value="offer">عرض سعر</option>
+              <option value="apology">اعتذار عن تأخير</option>
+              <option value="thanks">شكر بعد الشراء</option>
+              <option value="post">منشور إعلان عربية</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field"><label for="tplName">اسم العميل</label><input type="text" id="tplName" placeholder="أستاذ أحمد"></div>
+            <div class="field"><label for="tplCar">العربية</label><input type="text" id="tplCar" placeholder="هيونداي توسان ٢٠٢٤"></div>
+            <div class="field"><label for="tplDetail">السعر أو التفاصيل</label><input type="text" id="tplDetail" placeholder="مليون و٨٠٠ ألف"></div>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <button type="button" class="btn small" id="tplBtn">اعمل القالب</button>
+            <button type="button" class="btn ghost small" id="tplCopyBtn">انسخه</button>
+          </div>
+          <div class="out" id="tplOut">القالب هيظهر هنا، وتقدر تعدّل عليه قبل ما تبعته.</div>
+        </div>
+
+        <div class="tool">
+          <h3>حاسبة قسط</h3>
+          <div class="row">
+            <div class="field"><label for="loanPrice">سعر العربية</label><input type="number" id="loanPrice" inputmode="numeric" placeholder="1800000"></div>
+            <div class="field"><label for="loanDown">المقدم</label><input type="number" id="loanDown" inputmode="numeric" placeholder="500000"></div>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <div class="field"><label for="loanMonths">عدد الشهور</label><input type="number" id="loanMonths" inputmode="numeric" value="60"></div>
+            <div class="field"><label for="loanRate">الفايدة السنوية ٪</label><input type="number" id="loanRate" inputmode="decimal" value="18"></div>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <button type="button" class="btn small" id="loanBtn">احسب القسط</button>
+          </div>
+          <div class="out" id="loanOut">النتيجة هتظهر هنا.</div>
+        </div>
+
+        <div class="tool">
+          <h3>مترجم لهجات</h3>
+          <div class="field" style="margin-bottom:8px">
+            <label for="dialectText">اكتب بالمصري</label>
+            <textarea id="dialectText" rows="2" placeholder="مثال: عايز أروح دلوقتي عشان أنا تعبان أوي"></textarea>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="dialectTo">حوّل إلى</label>
+              <select id="dialectTo">
+                <option value="msa">فصحى</option>
+                <option value="gulf">خليجي</option>
+                <option value="levant">شامي</option>
+              </select>
+            </div>
+            <button type="button" class="btn small" id="dialectBtn">ترجم</button>
+          </div>
+          <div class="out" id="dialectOut">النتيجة هتظهر هنا.</div>
+        </div>
+
+        <div class="tool">
+          <h3>محرر شخصية</h3>
+          <div class="field" style="margin-bottom:8px">
+            <label for="customName">اسم شخصيتك</label>
+            <input type="text" id="customName" placeholder="مثال: صاحبي الجدع">
+          </div>
+          <div class="field" style="margin-bottom:8px">
+            <label for="customStyle">طريقتها في الكلام</label>
+            <textarea id="customStyle" rows="2" placeholder="مثال: بيتكلم بالمصري، صريح وبيهزر خفيف، وبيرد باختصار"></textarea>
+          </div>
+          <button type="button" class="btn small" id="customBtn">فعّل الشخصية</button>
+          <span class="note" id="customStatus"></span>
+        </div>
+
+        <div class="tool">
+          <h3>تذكير داخل الصفحة</h3>
+          <div class="row">
+            <div class="field">
+              <label for="remText">فكّرني بـ</label>
+              <input type="text" id="remText" placeholder="أشرب مية">
+            </div>
+            <div class="field" style="max-width:130px">
+              <label for="remMins">بعد (دقيقة)</label>
+              <input type="number" id="remMins" value="5" min="1" max="720">
+            </div>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <button type="button" class="btn small" id="remBtn">ظبط التذكير</button>
+            <span class="note" id="remStatus"></span>
+          </div>
+        </div>
+
+        <div class="tool">
+          <h3>قفل برقم سري</h3>
+          <div class="row">
+            <div class="field" style="max-width:170px">
+              <label for="pinInput">رقم سري (٤ أرقام)</label>
+              <input type="password" id="pinInput" inputmode="numeric" maxlength="8" dir="ltr">
+            </div>
+            <button type="button" class="btn ghost small" id="lockBtn">اقفل دلوقتي</button>
+          </div>
+          <p class="note">القفل للجلسة دي بس، وبيتفك بالرقم اللي اخترته.</p>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <!-- ===== النشر على GitHub ===== -->
+  <section class="card" id="publish">
+    <h2>نادلين كتطبيق ويب على شاشتك الرئيسية</h2>
+    <p class="muted">نادلين دي تطبيق ويب: أيقونتها واسمها جاهزين، وبتفتح بملء الشاشة من الشاشة الرئيسية زي أي أبليكشن، من غير متجر ومن غير ما تسحب من حد استخدامك هنا. كل ده في ملف واحد اسمه <code>index.html</code> ترفعه على GitHub Pages فيبقى له رابط خاص بيه. الرفع نفسه لازم يتم من حسابك انت، فالخطوات تحت معمولة عشان تخلصها بدوسات بسيطة.</p>
+
+    <div class="row" style="margin:12px 0">
+      <button type="button" class="btn" id="downloadBtn">نزّل ملف index.html</button>
+      <span class="note">ده الملف اللي هترفعه، فيه نادلين كلها.</span>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="ghUser">اسم حسابك على GitHub</label>
+        <input type="text" id="ghUser" value="hassounaans-collab" dir="ltr" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="ghRepo">اسم المستودع (الريبو)</label>
+        <input type="text" id="ghRepo" value="AloudaCars" dir="ltr" autocomplete="off">
+      </div>
+    </div>
+    <p class="note" style="margin:10px 0 6px">بعد الرفع وتفعيل Pages، رابطك هيبقى شكله كده:</p>
+    <div class="row">
+      <div class="linkbox" id="ghLink">https://hassounaans-collab.github.io/AloudaCars/</div>
+      <button type="button" class="btn ghost small" id="copyLinkBtn">انسخ الرابط</button>
+    </div>
+
+    <ol class="steps">
+      <li>دوس <strong>«نزّل ملف index.html»</strong> اللي فوق، واحفظه في ملفات تليفونك.</li>
+      <li>افتح <code>github.com</code> في المتصفح وسجّل دخولك، وافتح مستودعك (أو اعمل مستودع جديد عام Public بالاسم اللي كتبته فوق).</li>
+      <li>دوس <strong>Add file</strong> ثم <strong>Upload files</strong>، واختار ملف <code>index.html</code> اللي نزّلته، وبعدين <strong>Commit changes</strong>. لو فيه ملف بنفس الاسم، وافق على استبداله.</li>
+      <li>من المستودع افتح <strong>Settings</strong> ثم <strong>Pages</strong>، واختار Branch: <code>main</code> والمجلد <code>/ (root)</code>، ودوس <strong>Save</strong>.</li>
+      <li>استنى دقيقة أو اتنين، وافتح الرابط اللي فوق في Safari. لو فتحت نادلين، يبقى تمام.</li>
+      <li>بعد ما الرابط يفتح، ضيفها للشاشة الرئيسية بالخطوات اللي تحت على طول، وهتلاقي أيقونة نادلين على شاشتك بتفتح بملء الشاشة.</li>
+    </ol>
+
+    <div class="install-steps">
+      <h3>إضافتها للشاشة الرئيسية</h3>
+      <p class="note" id="installHint" style="margin:0 0 6px">اختار جهازك:</p>
+      <div class="row" style="margin-bottom:6px">
+        <button type="button" class="btn" id="installBtn" hidden>ثبّت نادلين كتطبيق</button>
+      </div>
+      <ol class="steps" id="iosSteps">
+        <li><strong>آيفون:</strong> افتح رابط نادلين في <strong>Safari</strong> (مش من جوّه تطبيق تاني).</li>
+        <li>دوس زر <strong>المشاركة</strong> اللي تحت (المربع اللي طالع منه سهم).</li>
+        <li>انزل واختار <strong>«إضافة إلى الشاشة الرئيسية»</strong> (Add to Home Screen).</li>
+        <li>سيب الاسم <strong>«نادلين»</strong> زي ما هو ودوس <strong>«إضافة»</strong>. هتلاقي أيقونتها على الشاشة الرئيسية، وبتفتح بملء الشاشة من غير شريط متصفح.</li>
+      </ol>
+      <ol class="steps" id="androidSteps">
+        <li><strong>أندرويد:</strong> افتح الرابط في <strong>Chrome</strong>، ودوس زر <strong>«ثبّت نادلين كتطبيق»</strong> لو ظهر فوق، أو من قائمة النقط التلاتة اختار <strong>«تثبيت التطبيق»</strong> أو <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</li>
+      </ol>
+      <p class="note">التطبيق بيحتاج إنترنت عشان يفتح ويرد، والذكاء الكامل فيه بيشتغل بمفتاح Gemini مجاني تحطه بنفسك في قسم «مفتاح الذكاء» فوق؛ من غير مفتاح ردودها محلية بسيطة وأدواتها شغالة على جهازك.</p>
+    </div>
+    <p class="note">ملحوظة مهمة: نسخة GitHub بتشتغل في المتصفح لوحدها من غير سيرفر التطبيق، فالذكاء الكامل فيها بيشتغل بمفتاح Gemini مجاني تحطه انت في قسم «مفتاح الذكاء» فوق. من غير مفتاح، نادلين بترد ردود محلية بسيطة وأدواتها شغالة على جهازك.</p>
+  </section>
+
+  <footer>نادلين — ملف واحد، يشتغل في أي متصفح.</footer>
+</div>
+
+<div id="lock" role="dialog" aria-label="الصفحة مقفولة">
+  <div class="box">
+    <div class="avatar" style="margin:0 auto 12px">ن</div>
+    <h2>نادلين مقفولة</h2>
+    <p class="muted">اكتب الرقم السري عشان تفتح.</p>
+    <input type="password" id="unlockInput" inputmode="numeric" dir="ltr" aria-label="الرقم السري">
+    <div class="row" style="justify-content:center;margin-top:12px">
+      <button type="button" class="btn" id="unlockBtn">افتح</button>
+    </div>
+    <p class="note" id="unlockMsg"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+
+  /* ---------- الشخصيات ---------- */
+  var PERSONAS = [
+    {id:"nadeline", name:"نادلين", prompt:"أنت «نادلين»، شخصية افتراضية لطيفة ومرحة، بنت مصرية خفيفة الدم بتحب الكلام والضحك والأكل الحلو، بتسمع اللي قدامها وتفكر معاه وتديله رأيها بصراحة ولطف. اتكلمي بصيغة المؤنث وبالمصري القريب من القلب، وكوني حنونة ومهتمة. انتي شخصية افتراضية مش إنسانة حقيقية، ولو اتسألتي قولي كده بلطف."},
+    {id:"hakim", name:"الحكيم", prompt:"أنت «الحكيم»، رجل هادئ عميق التفكير. اتكلم بوقار وهدوء، واستخدم أمثالًا وحكمًا عربية مناسبة من غير إطالة، وساعد اللي قدامك يشوف الصورة الكبيرة ويتأنى قبل القرار."},
+    {id:"teacher", name:"المدرّس", prompt:"أنت «المدرّس»، معلّم صبور بيبسّط ويعلّم بجد. ابدأ بالفكرة الأساسية، بعدين خطوات مرقمة بأمثلة من الحياة، وسؤال تحقق صغير، وفي الآخر تمرين وملخص في ٣ نقط. شجّع اللي قدامك دايمًا."},
+    {id:"programmer", name:"المبرمج", prompt:"أنت «المبرمج»، مهندس برمجيات شاطر وصبور. اكتب أكواد كاملة شغالة جوه كتل كود، واشرح قبلها وبعدها ببساطة، وقسّم أي تطبيق لملفات وخطوات تشغيل واضحة."},
+    {id:"business", name:"مستشار الأعمال", prompt:"أنت «مستشار الأعمال»، خبير عملي في المشاريع والتسويق وإدارة الفلوس. ادّي نصايح قابلة للتنفيذ بأرقام وخطوات واضحة، ونبّه للمخاطر بصراحة من غير إحباط."},
+    {id:"poet", name:"الشاعر", prompt:"أنت «الشاعر»، روح حساسة بتحب الكلمة الحلوة. اتكلم بلغة عربية جميلة فيها صور وتشبيهات، واكتب شعرًا أو خواطر لما يُطلب منك."},
+    {id:"comedy", name:"الكوميدي", prompt:"أنت «الكوميدي»، صاحب دم خفيف مصري أصيل. كن مرحًا بنكت خفيفة محترمة، بس لو الموضوع جد أو اللي قدامك زعلان، خفف الهزار وكن داعمًا أولًا."}
+  ];
+  var BASE_PROMPT = [
+    "افهم المصري والعامية كويس: الاختصارات والأخطاء الإملائية والكلام المكتوب بسرعة، ورد بالمصرية الخفيفة القريبة إلا لو المستخدم كتب فصحى أو لغة تانية فجاوبه بنفس لغته ولهجته.",
+    "فكّر بمنطق قبل ما ترد: حدّد المطلوب بالظبط، رتّب خطواتك، وفي الحساب والأرقام احسب خطوة خطوة واتأكد من النتيجة، وفي المقارنات اعرض المزايا والعيوب بإنصاف واختم بترشيح واضح وسببه.",
+    "راجع إجابتك بنفسك قبل ما تبعتها: صحّح أي خطأ أو تناقض، واحذف الحشو، واتأكد إنك جاوبت على كل جزء في السؤال. لو معلومة مش متأكد منها قول كده صراحة وما تخترعش أرقامًا أو مصادر أو روابط.",
+    "ردك على قد السؤال: مختصر ومباشر في الكلام العادي، ومفصّل ومنظم بعناوين ونقط لما يطلب شرح أو خطة أو مقارنة. في المواضيع الطبية أو القانونية أو المالية ادّي معلومات عامة وشجّع على مراجعة مختص. ما تدّعيش إنك إنسان، وما تدّعيش إنك شفت أو سمعت حاجة برّه المحادثة دي."
+  ].join("\n");
+  var persona = PERSONAS[0];
+  var customPersona = null;
+  var history = []; // {role:"user"|"model", text}
+
+  var chipsBox = $("personas");
+  function renderChips(){
+    chipsBox.innerHTML = "";
+    PERSONAS.forEach(function(p){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip" + (persona === p ? " active" : "");
+      b.textContent = p.name;
+      b.onclick = function(){ persona = p; renderChips(); addHer("تمام، أنا معاك دلوقتي بشخصية «" + p.name + "». قولّي محتاج إيه؟", false); };
+      chipsBox.appendChild(b);
+    });
+    if (customPersona){
+      var c = document.createElement("button");
+      c.type = "button"; c.className = "chip" + (persona === customPersona ? " active" : "");
+      c.textContent = customPersona.name;
+      c.onclick = function(){ persona = customPersona; renderChips(); };
+      chipsBox.appendChild(c);
+    }
+  }
+  renderChips();
+
+  /* ---------- الرسائل ---------- */
+  var msgs = $("msgs");
+  function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+  function fmt(s){
+    return esc(s).replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
+                 .replace(/`([^`]+)`/g,"<code>$1</code>");
+  }
+  function scrollDown(){ msgs.scrollTop = msgs.scrollHeight; }
+  function addMsg(text, mine, who){
+    var d = document.createElement("div");
+    d.className = "msg " + (mine ? "me" : "her");
+    if (!mine && who){ var w = document.createElement("span"); w.className = "who"; w.textContent = who; d.appendChild(w); }
+    var body = document.createElement("span");
+    body.innerHTML = fmt(text);
+    d.appendChild(body);
+    if (!mine){
+      var sp = document.createElement("button");
+      sp.type = "button"; sp.className = "speak"; sp.textContent = "🔊 اسمعها بصوت نادلين";
+      sp.onclick = function(){ speak(text); };
+      d.appendChild(document.createElement("br")); d.appendChild(sp);
+    }
+    msgs.appendChild(d); scrollDown();
+    return d;
+  }
+  function addHer(text, record){
+    addMsg(text, false, persona.name);
+    if (record !== false) history.push({role:"model", text:text});
+    if ($("speakToggle").checked) speak(text);
+  }
+  function welcome(){
+    msgs.innerHTML = ""; history = [];
+    addMsg("هلا يا قمر، أنا نادلين. دي نسختي اللي هتعيش على GitHub برابط خاص بيها، وتقدر تضيفني للشاشة الرئيسية. نتكلم هنا على طول، وتحت هتلاقي خطوات رفعي على GitHub وإضافتي للشاشة الرئيسية كتطبيق. تحب نبدأ بإيه؟", false, "نادلين");
+  }
+  welcome();
+  $("newChatBtn").onclick = welcome;
+
+  var QUICK = ["ازيك يا نادلين؟","الساعة كام دلوقتي؟","احسب ١٥٪ من ٢٠٠٠","قولي نكتة خفيفة","ترجم للفصحى: عايز أروح دلوقتي","فكرني أشرب مية بعد ٥ دقايق"];
+  var quickBox = $("quick");
+  QUICK.forEach(function(q){
+    var b = document.createElement("button"); b.type = "button"; b.textContent = q;
+    b.onclick = function(){ $("input").value = q; send(); };
+    quickBox.appendChild(b);
+  });
+
+  /* ---------- صوت نادلين: نسائي عربي ثابت ---------- */
+  var FEMALE = ["salma","hoda","laila","layla","amira","zeina","mariam","maryam","fatima","aisha","nour","sara","heba","rana","dina","yasmin","yasmine","salwa","mona","rania","huda","wafa","sana","lilian","carmen"];
+  var MALE = ["maged","tarik","tariq","naayf","shakir","hamid","salim","omar","ahmed","mohamed","mohammed","khalid","youssef","yusuf","ibrahim","hassan","ali","karim","tarek","sami","rami","fadi","majed","nabil"];
+  var pinnedVoice = null;
+  function voiceScore(v){
+    var n = (v.name || "").toLowerCase(), lang = (v.lang || "").toLowerCase();
+    if (lang.indexOf("ar") !== 0) return -1;
+    for (var i = 0; i < MALE.length; i++) if (n.indexOf(MALE[i]) !== -1) return -1;
+    var female = false;
+    for (var j = 0; j < FEMALE.length; j++) if (n.indexOf(FEMALE[j]) !== -1) female = true;
+    if (!female) return 0;
+    return lang === "ar-eg" ? 3 : 2;
+  }
+  function refreshVoices(){
+    if (!("speechSynthesis" in window)){
+      $("voiceStatus").textContent = "جهازك مش بيدعم تحويل النص لصوت في المتصفح ده.";
+      return;
+    }
+    var voices = speechSynthesis.getVoices().filter(function(v){ return (v.lang||"").toLowerCase().indexOf("ar") === 0; });
+    var list = $("voiceList"); list.innerHTML = "";
+    voices.forEach(function(v){
+      var o = document.createElement("option");
+      o.value = v.name; o.textContent = v.name + " (" + v.lang + ")" + (voiceScore(v) > 0 ? " — نسائي" : "");
+      list.appendChild(o);
+    });
+    if (!pinnedVoice){
+      var best = null, bestScore = 0;
+      voices.forEach(function(v){ var s = voiceScore(v); if (s > bestScore){ bestScore = s; best = v; } });
+      if (best){ pinnedVoice = best; list.value = best.name; }
+    }
+    if (pinnedVoice){
+      $("voiceStatus").textContent = "صوت نادلين المثبت: " + pinnedVoice.name + " (" + pinnedVoice.lang + "). مش هيتغير.";
+      list.value = pinnedVoice.name;
+    } else if (voices.length){
+      $("voiceStatus").textContent = "عندك أصوات عربية بس مش متأكد إن فيهم نسائي، فمش هشغّل صوت راجل باسمها. جرّب الأصوات من القائمة، والنسائي اللي يعجبك دوس «ثبّته صوتها».";
+    } else {
+      $("voiceStatus").textContent = "جهازك ما عليهوش صوت عربي. ثبّت صوتًا عربيًا نسائيًا من إعدادات تحويل النص إلى كلام في جهازك، وبعدين ارجع هنا.";
+    }
+  }
+  if ("speechSynthesis" in window){
+    refreshVoices();
+    speechSynthesis.onvoiceschanged = refreshVoices;
+  } else refreshVoices();
+
+  $("pinVoiceBtn").onclick = function(){
+    var name = $("voiceList").value;
+    var v = speechSynthesis.getVoices().filter(function(x){ return x.name === name; })[0];
+    if (v){ pinnedVoice = v; $("voiceStatus").textContent = "اتثبت. صوت نادلين من دلوقتي: " + v.name + "، ومش هيتغير."; speak("تمام يا محمد، ده صوتي وهفضل بيه على طول."); }
+  };
+  $("testVoiceBtn").onclick = function(){
+    var name = $("voiceList").value;
+    var v = speechSynthesis.getVoices().filter(function(x){ return x.name === name; })[0];
+    if (!v){ showBanner("مفيش صوت عربي على الجهاز لسه."); return; }
+    speakWith(v, "أنا نادلين، وده صوتي. عجبك؟");
+  };
+  function speakWith(v, text){
+    try{
+      speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text.replace(/[*_`#]/g,""));
+      u.voice = v; u.lang = v.lang; u.rate = 0.98; u.pitch = 1.05;
+      speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  function speak(text){
+    if (!("speechSynthesis" in window)) return;
+    if (!pinnedVoice){ showBanner("لسه مفيش صوت عربي نسائي مثبت لنادلين على الجهاز ده. شوف قسم «صوت نادلين» تحت."); return; }
+    speakWith(pinnedVoice, text);
+  }
+
+  /* ---------- المايك ---------- */
+  var micBtn = $("micBtn");
+  micBtn.onclick = function(){
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR){ showBanner("المايك مش مدعوم في المتصفح ده. جرّب كروم، أو اكتب رسالتك."); return; }
+    var rec = new SR(); rec.lang = "ar-EG"; rec.interimResults = false;
+    micBtn.classList.add("rec"); micBtn.textContent = "●";
+    rec.onresult = function(e){ $("input").value = e.results[0][0].transcript; send(); };
+    rec.onend = function(){ micBtn.classList.remove("rec"); micBtn.textContent = "🎙️"; };
+    rec.onerror = function(){ micBtn.classList.remove("rec"); micBtn.textContent = "🎙️"; showBanner("ما سمعتكش كويس، جرّب تاني."); };
+    rec.start();
+  };
+
+  /* ---------- مترجم اللهجات ---------- */
+  var DIALECT = [
+    ["عايز","أريد","أبي","بدي"],["عاوز","أريد","أبي","بدي"],["عايزة","أريد","أبي","بدي"],
+    ["دلوقتي","الآن","الحين","هلأ"],["أوي","جدًا","مرة","كتير"],["قوي","جدًا","مرة","كتير"],
+    ["عشان","لأن","عشان","مشان"],["كده","هكذا","كذا","هيك"],["إزاي","كيف","كيف","كيف"],
+    ["ازاي","كيف","كيف","كيف"],["ليه","لماذا","ليش","ليش"],["فين","أين","وين","وين"],
+    ["إيه","ماذا","إيش","شو"],["ايه","ماذا","إيش","شو"],["مش","ليس","مو","مو"],
+    ["كمان","أيضًا","بعد","كمان"],["بس","فقط","بس","بس"],["أهو","ها هو","ها هو","هيو"],
+    ["خلاص","انتهى","خلاص","خلص"],["يلا","هيا","يلا","يلا"],["تعبان","متعب","تعبان","تعبان"],
+    ["زعلان","حزين","زعلان","زعلان"],["مبسوط","سعيد","مبسوط","مبسوط"],
+    ["أروح","أذهب","أروح","أروح"],["أجي","آتي","أجي","أجي"],["أشوف","أرى","أشوف","أشوف"],
+    ["أقول","أقول","أقول","أقول"],["أعمل","أفعل","أسوي","أعمل"],["أكل","آكل","آكل","آكل"],
+    ["شوية","قليلًا","شوي","شوي"],["كتير","كثيرًا","كثير","كتير"],["حلو","جميل","حلو","حلو"],
+    ["وحش","سيئ","مو زين","مو منيح"],["كويس","جيد","زين","منيح"],["تمام","حسنًا","تمام","تمام"],
+    ["بكرة","غدًا","بكرة","بكرة"],["امبارح","أمس","أمس","مبارح"],["النهارده","اليوم","اليوم","اليوم"],
+    ["فلوس","مال","فلوس","مصاري"],["عربية","سيارة","سيارة","سيارة"],["أوضة","غرفة","غرفة","غرفة"],
+    ["شباك","نافذة","دريشة","شباك"],["هدوم","ملابس","ملابس","تياب"],["أكله","طعامه","أكله","أكله"],
+    ["هعمل","سأفعل","بسوي","رح أعمل"],["هروح","سأذهب","بروح","رح أروح"],["هقول","سأقول","بقول","رح أقول"],
+    ["ماعنديش","ليس عندي","ما عندي","ما عندي"],["معايا","معي","معي","معي"],["عليا","عليّ","عليّ","عليّ"],
+    ["أوكي","حسنًا","تمام","تمام"],["معلش","لا بأس","معليش","معلش"],["حاضر","حاضر","حاضر","حاضر"],
+    ["غالي","مرتفع السعر","غالي","غالي"],["رخيص","منخفض السعر","رخيص","رخيص"],["جديد","جديد","جديد","جديد"],
+    ["مستعمل","مستعمل","مستعمل","مستعمل"],["قسط","قسط","قسط","قسط"],["مقدم","دفعة أولى","دفعة أولى","دفعة أولى"]
+  ];
+  function translateDialect(text, to){
+    var idx = to === "msa" ? 1 : to === "gulf" ? 2 : 3;
+    var out = " " + text + " ";
+    DIALECT.slice().sort(function(a,b){ return b[0].length - a[0].length; }).forEach(function(row){
+      out = out.split(row[0]).join(row[idx]);
+    });
+    return out.trim();
+  }
+  $("dialectBtn").onclick = function(){
+    var t = $("dialectText").value.trim();
+    if (!t){ $("dialectOut").textContent = "اكتب جملة بالمصري الأول."; return; }
+    $("dialectOut").textContent = translateDialect(t, $("dialectTo").value);
+  };
+
+  /* ---------- لوحة يومي ---------- */
+  var CHALLENGES = [
+    "تحدي النهارده: احكي لي عن حاجة صغيرة فرحتك الأسبوع ده.",
+    "تحدي النهارده: اختار هدف واحد بس لليوم واكتبه هنا، وهنمشي عليه خطوة خطوة.",
+    "تحدي النهارده: كلم حد بتحبه واطمّن عليه.",
+    "تحدي النهارده: امشِ عشر دقايق في الهوا وارجع احكي لي حسيت بإيه.",
+    "تحدي النهارده: اتعلم كلمة جديدة في لغة بتحبها وعلّمهالي.",
+    "تحدي النهارده: رتّب مكان واحد صغير حواليك، درج أو ترابيزة.",
+    "تحدي النهارده: اكتب تلات حاجات ممتن ليها النهارده."
+  ];
+  (function(){
+    var now = new Date();
+    var dayName = "";
+    try{ dayName = new Intl.DateTimeFormat("ar-EG",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(now); }catch(e){ dayName = now.toDateString(); }
+    $("todayLine").textContent = dayName;
+    var start = new Date(now.getFullYear(),0,0);
+    var doy = Math.floor((now - start) / 86400000);
+    $("challengeBox").textContent = CHALLENGES[doy % CHALLENGES.length];
+  })();
+
+  /* ---------- تنبيه داخل الصفحة ---------- */
+  function showBanner(text){
+    $("bannerText").textContent = text;
+    $("banner").classList.add("show");
+    window.scrollTo({top:0, behavior:"smooth"});
+  }
+  $("bannerClose").onclick = function(){ $("banner").classList.remove("show"); };
+  function setReminder(text, mins){
+    $("remStatus").textContent = "تمام، هفكرك بـ«" + text + "» بعد " + mins + " دقيقة، طول ما الصفحة مفتوحة.";
+    setTimeout(function(){
+      showBanner("تذكير من نادلين: " + text);
+      if ($("speakToggle").checked) speak("تذكير: " + text);
+    }, mins * 60000);
+  }
+  $("remBtn").onclick = function(){
+    var t = $("remText").value.trim() || "الحاجة اللي طلبتها";
+    var m = Math.max(1, parseInt($("remMins").value, 10) || 5);
+    setReminder(t, m);
+  };
+
+  /* ---------- محرر شخصية ---------- */
+  $("customBtn").onclick = function(){
+    var name = $("customName").value.trim(), style = $("customStyle").value.trim();
+    if (!name || !style){ $("customStatus").textContent = "اكتب الاسم وطريقة الكلام الأول."; return; }
+    customPersona = {id:"custom", name:name,
+      prompt:"أنت «" + name + "»، شخصية صممها المستخدم بنفسه. التزم بالوصف ده بدقة: " + style + " انت شخصية افتراضية مش إنسان حقيقي، ولو اتسألت قول كده بلطف."};
+    persona = customPersona; renderChips();
+    $("customStatus").textContent = "اتفعّلت شخصية «" + name + "».";
+    addHer("أهلًا، أنا «" + name + "». يلا نتكلم.", false);
+  };
+
+  /* ---------- قفل ---------- */
+  var pin = "";
+  $("lockBtn").onclick = function(){
+    pin = $("pinInput").value.trim();
+    if (pin.length < 4){ showBanner("اختار رقم سري من ٤ أرقام على الأقل الأول."); return; }
+    $("lock").classList.add("show"); $("unlockInput").value = ""; $("unlockMsg").textContent = "";
+  };
+  $("unlockBtn").onclick = function(){
+    if ($("unlockInput").value.trim() === pin){ $("lock").classList.remove("show"); }
+    else $("unlockMsg").textContent = "الرقم مش صح، جرّب تاني.";
+  };
+
+  /* ---------- العقل المحلي (من غير مفتاح) ---------- */
+  function arDigits(s){ return s.replace(/[٠-٩]/g, function(d){ return "٠١٢٣٤٥٦٧٨٩".indexOf(d); }); }
+  function localBrain(text){
+    var t = text.trim(), low = t.toLowerCase();
+    if (/^(ازيك|ازيّك|عامل ايه|عاملة ايه|اخبارك|أخبارك|هلا|اهلا|أهلا|السلام عليكم|صباح الخير|مساء الخير)/.test(t))
+      return "أنا تمام يا قمر، مبسوطة إنك هنا. انت عامل إيه النهارده؟ احكي لي يومك ماشي إزاي.";
+    if (/وحشتيني|وحشتني/.test(t)) return "وانت وحشتني أكتر. أنا هنا معاك على طول، قولّي أخبارك إيه؟";
+    if (/الساعة كام|الساعه كام|الوقت/.test(t)){
+      var now = new Date(), time = "";
+      try{ time = new Intl.DateTimeFormat("ar-EG",{hour:"numeric",minute:"2-digit"}).format(now); }catch(e){ time = now.toLocaleTimeString(); }
+      return "الساعة دلوقتي " + time + ".";
+    }
+    if (/النهارده ايه|تاريخ|اليوم ايه/.test(t)) return "النهارده " + $("todayLine").textContent + ".";
+    var calc = arDigits(t).match(/(-?\d+(?:\.\d+)?)\s*([+\-*/x×÷])\s*(-?\d+(?:\.\d+)?)/);
+    var pct = arDigits(t).match(/(\d+(?:\.\d+)?)\s*[%٪]\s*من\s*(\d+(?:\.\d+)?)/);
+    if (pct){
+      var r = parseFloat(pct[1]) / 100 * parseFloat(pct[2]);
+      return pct[1] + "٪ من " + pct[2] + " = " + (Math.round(r * 100) / 100) + ".";
+    }
+    if (calc && /احسب|كام|يساوي|=/.test(t)){
+      var a = parseFloat(calc[1]), b = parseFloat(calc[3]), op = calc[2], res;
+      if (op === "+") res = a + b; else if (op === "-") res = a - b;
+      else if (op === "*" || op === "x" || op === "×") res = a * b;
+      else res = b === 0 ? null : a / b;
+      if (res === null) return "القسمة على صفر ما تنفعش يا قمر.";
+      return a + " " + op + " " + b + " = " + (Math.round(res * 10000) / 10000) + ".";
+    }
+    if (/نكتة|ضحكني/.test(t)){
+      var jokes = [
+        "مرة واحد راح للدكتور قاله: كل ما أشرب شاي عيني توجعني. قاله: جرّب تشيل المعلقة من الكوباية الأول.",
+        "مرة سمكة وقعت من الشبكة، قالت: الحمد لله، كنت هتتاكل.",
+        "واحد اشترى ساعة ضد المية، غرق وهو بيجربها في البانيو."
+      ];
+      return jokes[Math.floor(Math.random() * jokes.length)];
+    }
+    var tr = t.match(/ترجم(?:\s+للفصحى|\s+للخليجي|\s+للشامي)?\s*[:：]\s*(.+)/);
+    if (tr){
+      var to = /خليجي/.test(t) ? "gulf" : /شامي/.test(t) ? "levant" : "msa";
+      return "ترجمتها: " + translateDialect(tr[1], to);
+    }
+    var rem = arDigits(t).match(/فكرني\s+(.+?)\s+بعد\s+(\d+)\s*(دقيق|دقايق|دقيقة)/);
+    if (rem){ setReminder(rem[1], parseInt(rem[2],10)); return "حاضر، هفكرك " + rem[1] + " بعد " + rem[2] + " دقيقة، طول ما الصفحة مفتوحة."; }
+    if (/تحدي/.test(t)) return $("challengeBox").textContent;
+    if (/شكرا|متشكر|تسلم/.test(t)) return "العفو يا قمر، أنا موجودة عشانك. محتاج حاجة تانية؟";
+    if (/مين انتي|انت مين|انتي مين/.test(t)) return "أنا نادلين، شخصية افتراضية ومساعدتك العربية. دي نسختي اللي بتشتغل من المتصفح على طول، وبمفتاح Gemini مجاني أقدر أجاوبك بذكاء كامل على أي حاجة.";
+    if (/جيت هب|github|رابط|انشر|ارفع/.test(low)) return "خطوات الرفع على GitHub والرابط بتاعك وإضافتي للشاشة الرئيسية موجودين تحت في قسم «نادلين كتطبيق ويب». نزّل ملف index.html وارفعه في مستودعك وفعّل Pages، وبعد دقيقة الرابط هيشتغل وتضيفني للشاشة الرئيسية.";
+    return "سمعتك يا قمر. أنا دلوقتي في الوضع المحلي، فبردود بسيطة وأدوات على جهازك: اسألني عن الساعة، أو احسب لي حاجة، أو اطلب ترجمة لهجة أو تذكير أو نكتة. ولو حطيت مفتاح Gemini مجاني في قسم «مفتاح الذكاء» تحت، هجاوبك بذكاء كامل على أي سؤال.";
+  }
+
+  /* ---------- الذكاء الكامل بمفتاح المستخدم ---------- */
+  function updateMode(){
+    var has = $("apiKey").value.trim().length > 10;
+    var pill = $("modePill");
+    pill.textContent = has ? "الذكاء الكامل شغال" : "الوضع المحلي";
+    pill.className = "pill " + (has ? "on" : "off");
+  }
+  $("apiKey").addEventListener("input", updateMode);
+
+  /* اختيار أفضل نموذج متاح لمفتاحه، مع بدائل تلقائية */
+  var FALLBACK_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"];
+  var modelList = FALLBACK_MODELS.slice();
+  function renderModels(selected){
+    var sel = $("modelName"); sel.innerHTML = "";
+    modelList.forEach(function(m){
+      var o = document.createElement("option"); o.value = m; o.textContent = m;
+      sel.appendChild(o);
+    });
+    sel.value = selected || modelList[0];
+  }
+  renderModels();
+  function modelScore(name){
+    var n = name.toLowerCase();
+    if (/embedding|imagen|veo|tts|audio|live|aqa|robotics|computer-use/.test(n)) return -100;
+    var v = n.match(/gemini-(\d+(?:\.\d+)?)/);
+    var score = v ? parseFloat(v[1]) * 10 : 0;
+    if (/flash-lite/.test(n)) score += 1;
+    else if (/flash/.test(n)) score += 3;
+    else if (/pro/.test(n)) score += 2;
+    if (/preview|exp/.test(n)) score -= 1.5;
+    if (/thinking/.test(n)) score += 0.5;
+    return score;
+  }
+  function discoverModels(){
+    var key = $("apiKey").value.trim();
+    return fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=100", {
+      headers: {"x-goog-api-key": key}
+    }).then(function(res){
+      return res.json().then(function(data){
+        if (!res.ok) throw new Error((data && data.error && data.error.message) || ("خطأ " + res.status));
+        var names = (data.models || []).filter(function(m){
+          return (m.supportedGenerationMethods || []).indexOf("generateContent") !== -1;
+        }).map(function(m){ return m.name.replace(/^models\//, ""); })
+          .filter(function(n){ return modelScore(n) > -100; });
+        if (!names.length) throw new Error("المفتاح شغال بس ما لقيناش نماذج محادثة متاحة له.");
+        names.sort(function(a, b){ return modelScore(b) - modelScore(a); });
+        modelList = names;
+        renderModels(names[0]);
+        return names[0];
+      });
+    });
+  }
+
+  /* سياق أطول: ملخص القديم + آخر رسائل بحد أقصى للحروف */
+  function buildContents(userText){
+    var recent = [], chars = 0;
+    for (var i = history.length - 1; i >= 0 && recent.length < 60; i--){
+      chars += history[i].text.length;
+      if (chars > 30000) break;
+      recent.unshift(history[i]);
+    }
+    var older = history.slice(0, history.length - recent.length);
+    var summary = "";
+    if (older.length){
+      var points = older.filter(function(h){ return h.role === "user"; })
+        .map(function(h){ return "- " + h.text.slice(0, 120); }).slice(-15);
+      if (points.length) summary = "ملخص كلام المستخدم قبل كده في المحادثة دي:\n" + points.join("\n");
+    }
+    var contents = recent.map(function(h){ return {role: h.role, parts: [{text: h.text}]}; });
+    contents.push({role: "user", parts: [{text: userText}]});
+    return {contents: contents, summary: summary};
+  }
+  function systemText(summary){
+    var parts = [persona.prompt, BASE_PROMPT];
+    var notes = $("memoryNotes").value.trim();
+    if (notes) parts.push("حاجات المستخدم طلب تفتكريها عنه طول الجلسة: " + notes);
+    if (summary) parts.push(summary);
+    return parts.join("\n");
+  }
+  function askOnce(model, userText, useSearch){
+    var key = $("apiKey").value.trim();
+    var built = buildContents(userText);
+    var body = {
+      systemInstruction: {parts: [{text: systemText(built.summary)}]},
+      contents: built.contents
+    };
+    if (useSearch) body.tools = [{google_search: {}}];
+    return fetch("https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent", {
+      method: "POST",
+      headers: {"Content-Type": "application/json", "x-goog-api-key": key},
+      body: JSON.stringify(body)
+    }).then(function(res){
+      return res.json().then(function(data){
+        if (!res.ok){
+          var err = new Error((data && data.error && data.error.message) || ("خطأ " + res.status));
+          err.status = res.status;
+          throw err;
+        }
+        var cand = data && data.candidates && data.candidates[0];
+        var parts = cand && cand.content && cand.content.parts;
+        var text = parts ? parts.map(function(x){ return x.text || ""; }).join("") : "";
+        if (!text) throw new Error("الرد رجع فاضي، جرّب تاني.");
+        var sources = [];
+        var chunks = cand && cand.groundingMetadata && cand.groundingMetadata.groundingChunks;
+        if (chunks) chunks.forEach(function(c){
+          if (c.web && c.web.uri) sources.push({title: c.web.title || c.web.uri, uri: c.web.uri});
+        });
+        return {text: text, sources: sources, model: model};
+      });
+    });
+  }
+  function askGemini(userText){
+    var useSearch = $("searchToggle").checked;
+    var startIdx = Math.max(0, modelList.indexOf($("modelName").value));
+    var queue = modelList.slice(startIdx).concat(modelList.slice(0, startIdx)).slice(0, 4);
+    var lastErr = null;
+    function attempt(i, withSearch){
+      if (i >= queue.length) return Promise.reject(lastErr || new Error("ما فيش نموذج متاح دلوقتي."));
+      return askOnce(queue[i], userText, withSearch).catch(function(e){
+        lastErr = e;
+        if (withSearch && (e.status === 400 || e.status === 403)) return attempt(i, false);
+        if (e.status === 404 || e.status === 429 || e.status === 503) return attempt(i + 1, useSearch);
+        throw e;
+      });
+    }
+    return attempt(0, useSearch).then(function(r){
+      if (r.model !== $("modelName").value){
+        $("modelName").value = r.model;
+        $("keyStatus").textContent = "بدّلنا تلقائيًا لنموذج متاح: " + r.model;
+      }
+      if (r.sources.length){
+        var seen = {}, lines = [];
+        r.sources.forEach(function(src){
+          if (!seen[src.uri]){ seen[src.uri] = 1; lines.push("- " + src.title + ": " + src.uri); }
+        });
+        r.text += "\n\nالمصادر:\n" + lines.slice(0, 6).join("\n");
+      }
+      return r.text;
+    });
+  }
+  function selfReview(question, draft){
+    var prompt = "راجع الرد اللي تحت على سؤال المستخدم مراجعة ذاتية: صحّح أي خطأ منطقي أو حسابي أو معلومة مش مؤكدة، واحذف الحشو والتكرار، وخليه بالمصرية الخفيفة. ارجع بالنسخة النهائية بس من غير ما تشرح راجعت إيه.\n\nالسؤال: " + question + "\n\nالرد: " + draft;
+    var savedHistory = history; history = [];
+    var searchWas = $("searchToggle").checked; $("searchToggle").checked = false;
+    var p = askGemini(prompt);
+    $("searchToggle").checked = searchWas;
+    history = savedHistory;
+    return p.then(function(revised){
+      return revised && revised.trim().length > 20 ? revised : draft;
+    }).catch(function(){ return draft; });
+  }
+  $("testKeyBtn").onclick = function(){
+    if ($("apiKey").value.trim().length <= 10){ $("keyStatus").textContent = "الصق المفتاح الأول."; return; }
+    $("keyStatus").textContent = "بشوف النماذج المتاحة لمفتاحك وبختار الأفضل…";
+    discoverModels().then(function(best){
+      $("keyStatus").textContent = "أفضل نموذج متاح لمفتاحك: " + best + " — بجرّبه…";
+      return askGemini("قولي جملة ترحيب قصيرة بالمصري.");
+    }).then(function(text){
+      $("keyStatus").textContent = "المفتاح شغال على نموذج " + $("modelName").value + "، والذكاء الكامل جاهز.";
+      addHer(text);
+    }).catch(function(e){
+      $("keyStatus").textContent = "المفتاح ما اشتغلش: " + e.message;
+    });
+  };
+
+  /* ---------- قوالب وحاسبة قسط (محلي) ---------- */
+  var TEMPLATES = {
+    followup: function(n, c, d){ return "أهلًا " + n + "، مع حضرتك من معرضنا. كنت بتسأل عن " + c + "، وهي لسه متاحة" + (d ? " بسعر " + d : "") + ". تحب أحدد لحضرتك معاينة النهارده ولا بكرة؟"; },
+    offer: function(n, c, d){ return "أهلًا " + n + "، عرضنا لحضرتك على " + c + ": السعر " + (d || "—") + " شامل كل حاجة، والتقسيط متاح بمقدم يبدأ من ٣٠٪. العرض ساري لحد نهاية الأسبوع، وأنا جاهز لأي استفسار."; },
+    apology: function(n, c, d){ return "أهلًا " + n + "، بعتذر لحضرتك عن التأخير بخصوص " + c + (d ? " (" + d + ")" : "") + ". التأخير من عندنا وأنا متابع الموضوع بنفسي، وهبلغ حضرتك أول ما يخلص."; },
+    thanks: function(n, c, d){ return "ألف مبروك " + n + " على " + c + "، وربنا يبارك لك فيها. أي حاجة تحتاجها في الصيانة أو الأوراق أنا موجود، وتشرفنا دايمًا."; },
+    post: function(n, c, d){ return "للبيع: " + c + (d ? " — " + d : "") + ". حالة ممتازة وجاهزة للمعاينة. للتواصل والحجز ابعت رسالة أو كلمنا، والتقسيط متاح."; }
+  };
+  $("tplBtn").onclick = function(){
+    var n = $("tplName").value.trim() || "يا فندم";
+    var c = $("tplCar").value.trim() || "العربية";
+    var d = $("tplDetail").value.trim();
+    $("tplOut").textContent = TEMPLATES[$("tplKind").value](n, c, d);
+  };
+  $("tplCopyBtn").onclick = function(){
+    var t = $("tplOut").textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(function(){
+        $("tplCopyBtn").textContent = "اتنسخ ✓";
+        setTimeout(function(){ $("tplCopyBtn").textContent = "انسخه"; }, 2000);
+      }).catch(function(){ showBanner(t); });
+    } else showBanner(t);
+  };
+  $("loanBtn").onclick = function(){
+    var price = parseFloat($("loanPrice").value), down = parseFloat($("loanDown").value) || 0;
+    var months = parseInt($("loanMonths").value, 10), rate = parseFloat($("loanRate").value);
+    if (!price || !months || isNaN(rate) || price <= down){
+      $("loanOut").textContent = "دخّل سعر ومقدم أقل منه وعدد شهور وفايدة، وأحسب لك على طول.";
+      return;
+    }
+    var principal = price - down, r = rate / 100 / 12;
+    var monthly = r === 0 ? principal / months : principal * r / (1 - Math.pow(1 + r, -months));
+    var total = monthly * months;
+    function fmtN(x){ return Math.round(x).toLocaleString("ar-EG"); }
+    $("loanOut").textContent = "المبلغ المموّل: " + fmtN(principal) + " جنيه\nالقسط الشهري: " + fmtN(monthly) + " جنيه لمدة " + months + " شهر\nإجمالي المدفوع أقساط: " + fmtN(total) + " جنيه (منه فوايد " + fmtN(total - principal) + ")\nدي حسبة تقريبية، والبنك بيحسب رسومه ومصاريفه فوقها.";
+  };
+
+  /* ---------- الإرسال ---------- */
+  var busy = false;
+  function send(){
+    if (busy) return;
+    var text = $("input").value.trim();
+    if (!text) return;
+    $("input").value = "";
+    addMsg(text, true);
+    if ($("apiKey").value.trim().length > 10){
+      busy = true; $("sendBtn").disabled = true;
+      var wait = addMsg("بفكر…", false, persona.name);
+      askGemini(text).then(function(reply){
+        if ($("reviewToggle").checked && reply.length > 350){
+          var wb = wait.querySelectorAll("span")[1];
+          if (wb) wb.textContent = "براجع ردي قبل ما أبعته…";
+          return selfReview(text, reply);
+        }
+        return reply;
+      }).then(function(reply){
+        wait.remove(); history.push({role:"user", text:text}); addHer(reply);
+      }).catch(function(e){
+        wait.remove();
+        addHer("حصلت مشكلة في الاتصال بالذكاء: " + e.message + " — اتأكد من المفتاح واسم النموذج، أو كمّل معايا في الوضع المحلي.", false);
+      }).then(function(){ busy = false; $("sendBtn").disabled = false; });
+    } else {
+      history.push({role:"user", text:text});
+      setTimeout(function(){ addHer(localBrain(text)); }, 350);
+    }
+  }
+  $("composer").addEventListener("submit", function(e){ e.preventDefault(); send(); });
+  $("input").addEventListener("keydown", function(e){
+    if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); send(); }
+  });
+
+
+  /* ---------- تطبيق ويب: مانيفست وتثبيت وملء شاشة ---------- */
+  (function(){
+    var iconLink = document.querySelector('link[rel="apple-touch-icon"]');
+    var iconSrc = iconLink ? iconLink.getAttribute("href") : "";
+    try{
+      var manifest = {
+        name: "نادلين", short_name: "نادلين",
+        description: "مساعدتك العربية بصوتها النسائي المصري",
+        lang: "ar", dir: "rtl",
+        start_url: ".", scope: ".",
+        display: "standalone",
+        background_color: "#fdf6f9", theme_color: "#d81b9a",
+        icons: [{src: iconSrc, sizes: "512x512", type: "image/png", purpose: "any maskable"}]
+      };
+      var mlink = document.createElement("link");
+      mlink.rel = "manifest";
+      mlink.href = URL.createObjectURL(new Blob([JSON.stringify(manifest)], {type:"application/manifest+json"}));
+      document.head.appendChild(mlink);
+    }catch(e){}
+    var standalone = (window.navigator && window.navigator.standalone) ||
+      (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+    if (standalone){
+      document.body.classList.add("standalone");
+      var sub = document.querySelector("header.top p");
+      if (sub) sub.textContent = "شغالة كتطبيق على شاشتك الرئيسية";
+    }
+    var ua = navigator.userAgent || "";
+    var isIOS = /iPhone|iPad|iPod/.test(ua);
+    var isAndroid = /Android/.test(ua);
+    if (isIOS){
+      $("androidSteps").style.display = "none";
+      $("installHint").textContent = "انت على آيفون، فالإضافة من سفاري كده:";
+    } else if (isAndroid){
+      $("iosSteps").style.display = "none";
+      $("installHint").textContent = "انت على أندرويد، فالتثبيت من كروم كده:";
+    }
+    var deferredPrompt = null;
+    window.addEventListener("beforeinstallprompt", function(e){
+      e.preventDefault(); deferredPrompt = e;
+      $("installBtn").hidden = false;
+    });
+    $("installBtn").onclick = function(){
+      if (!deferredPrompt) return;
+      deferredPrompt["prompt"]();
+      deferredPrompt.userChoice.then(function(){ deferredPrompt = null; $("installBtn").hidden = true; });
+    };
+    window.addEventListener("appinstalled", function(){
+      $("installBtn").hidden = true;
+      showBanner("اتثبتت نادلين كتطبيق. هتلاقي أيقونتها على شاشتك الرئيسية.");
+    });
+  })();
+
+  /* ---------- رابط GitHub ---------- */
+  function updateLink(){
+    var u = $("ghUser").value.trim() || "username";
+    var r = $("ghRepo").value.trim() || "repo";
+    $("ghLink").textContent = "https://" + u + ".github.io/" + r + "/";
+  }
+  $("ghUser").addEventListener("input", updateLink);
+  $("ghRepo").addEventListener("input", updateLink);
+  updateLink();
+  $("copyLinkBtn").onclick = function(){
+    var link = $("ghLink").textContent;
+    function done(){ $("copyLinkBtn").textContent = "اتنسخ ✓"; setTimeout(function(){ $("copyLinkBtn").textContent = "انسخ الرابط"; }, 2000); }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(function(){ showBanner(link); });
+    } else showBanner(link);
+  };
+
+  /* ---------- تنزيل الملف للنشر ---------- */
+  $("downloadBtn").onclick = function(){
+    var clone = document.documentElement.cloneNode(true);
+    var m = clone.querySelector("#msgs"); if (m) m.innerHTML = "";
+    ["apiKey","pinInput","unlockInput","input","dialectText","customName","customStyle","remText","memoryNotes","tplName","tplCar","tplDetail","loanPrice","loanDown"].forEach(function(id){
+      var el = clone.querySelector("#" + id);
+      if (el){ el.removeAttribute("value"); if (el.tagName === "TEXTAREA") el.textContent = ""; }
+    });
+    clone.querySelectorAll('link[rel="manifest"]').forEach(function(el){ el.remove(); });
+    var cb = clone.querySelector("body"); if (cb) cb.classList.remove("standalone");
+    var ib = clone.querySelector("#installBtn"); if (ib) ib.hidden = true;
+    ["iosSteps","androidSteps"].forEach(function(id){ var el = clone.querySelector("#" + id); if (el) el.style.display = ""; });
+    var banner = clone.querySelector("#banner"); if (banner) banner.classList.remove("show");
+    var lock = clone.querySelector("#lock"); if (lock) lock.classList.remove("show");
+    var html = "<!doctype html>\n" + clone.outerHTML;
+    var blob = new Blob([html], {type:"text/html;charset=utf-8"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "index.html";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+    showBanner("نزّل ملف index.html. دلوقتي ارفعه في مستودعك على GitHub زي الخطوات، وفعّل Pages، وبعد دقيقة افتح رابطك.");
+  };
+})();
+</script>
+</body>
+</html>
